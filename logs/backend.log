@@ -1,0 +1,1000 @@
+[INFO] 2026-03-09 16:20:56,237 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-09 16:21:26,686 django.server "GET / HTTP/1.1" 200 12068
+[WARNING] 2026-03-09 16:21:27,183 django.request Not Found: /favicon.ico
+[WARNING] 2026-03-09 16:21:27,186 django.server "GET /favicon.ico HTTP/1.1" 404 2206
+[WARNING] 2026-03-09 16:21:38,294 django.request Not Found: /login/
+[WARNING] 2026-03-09 16:21:38,298 django.server "GET /login/ HTTP/1.1" 404 2191
+[INFO] 2026-03-09 16:26:01,426 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-09 16:26:02,723 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-09 16:26:07,606 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-09 16:26:09,405 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-09 16:27:45,795 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-09 16:27:46,660 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-09 16:28:06,667 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-09 16:28:07,591 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-09 16:28:10,961 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-09 16:28:12,313 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-09 16:29:10,237 django.request Not Found: /login/
+[WARNING] 2026-03-09 16:29:10,238 django.server "GET /login/ HTTP/1.1" 404 2339
+[WARNING] 2026-03-09 16:29:16,457 django.request Not Found: /login/
+[WARNING] 2026-03-09 16:29:16,461 django.server "GET /login/ HTTP/1.1" 404 2339
+[WARNING] 2026-03-09 16:29:17,915 django.request Not Found: /login/
+[WARNING] 2026-03-09 16:29:17,916 django.server "GET /login/ HTTP/1.1" 404 2339
+[WARNING] 2026-03-09 16:29:18,994 django.request Not Found: /login/
+[WARNING] 2026-03-09 16:29:18,995 django.server "GET /login/ HTTP/1.1" 404 2339
+[INFO] 2026-03-09 16:36:11,643 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-09 16:36:42,933 django.request Not Found: /
+[WARNING] 2026-03-09 16:36:42,938 django.server "GET / HTTP/1.1" 404 2303
+[INFO] 2026-03-09 16:37:47,473 django.server "GET /auth/login HTTP/1.1" 301 0
+[WARNING] 2026-03-09 16:37:47,549 django.request Method Not Allowed: /auth/login/
+[WARNING] 2026-03-09 16:37:47,556 django.server "GET /auth/login/ HTTP/1.1" 405 40
+[WARNING] 2026-03-09 16:39:06,695 django.request Method Not Allowed: /auth/register/
+[WARNING] 2026-03-09 16:39:06,698 django.server "GET /auth/register/ HTTP/1.1" 405 40
+[WARNING] 2026-03-09 16:39:12,114 django.request Method Not Allowed: /auth/register/
+[WARNING] 2026-03-09 16:39:12,122 django.server "GET /auth/register/ HTTP/1.1" 405 40
+[INFO] 2026-03-09 17:11:05,715 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-09 17:11:13,426 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-09 17:11:18,149 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-09 17:11:19,443 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-09 17:11:57,350 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-09 17:11:59,148 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 08:50:15,831 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-13 08:50:33,901 django.request Not Found: /
+[WARNING] 2026-03-13 08:50:33,902 django.server "GET / HTTP/1.1" 404 2303
+[WARNING] 2026-03-13 08:50:34,027 django.request Not Found: /favicon.ico
+[WARNING] 2026-03-13 08:50:34,028 django.server "GET /favicon.ico HTTP/1.1" 404 2354
+[INFO] 2026-03-13 08:50:49,480 django.server "GET /auth/register HTTP/1.1" 301 0
+[WARNING] 2026-03-13 08:50:49,493 django.request Method Not Allowed: /auth/register/
+[WARNING] 2026-03-13 08:50:49,495 django.server "GET /auth/register/ HTTP/1.1" 405 40
+[ERROR] 2026-03-13 08:53:18,668 django.request Internal Server Error: /auth/verify-email/
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/fields/__init__.py", line 2766, in to_python
+    return uuid.UUID(**{input_form: value})
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/anaconda3/lib/python3.13/uuid.py", line 181, in __init__
+    raise ValueError('badly formed hexadecimal UUID string')
+ValueError: badly formed hexadecimal UUID string
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/jonah/Brain/engines/auth_engine/views.py", line 143, in get
+    data = verify_email(schema)
+  File "/home/jonah/Brain/engines/auth_engine/services.py", line 143, in verify_email
+    user = User.objects.get(id=uid)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/query.py", line 625, in get
+    clone = self._chain() if self.query.combinator else self.filter(*args, **kwargs)
+                                                        ~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/query.py", line 1542, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/query.py", line 1560, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/query.py", line 1570, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/sql/query.py", line 1676, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/sql/query.py", line 1708, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ~~~~~~~~~~~~~~~~~^
+        child,
+        ^^^^^^
+    ...<7 lines>...
+        update_join_types=update_join_types,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/sql/query.py", line 1618, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/sql/query.py", line 1445, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/lookups.py", line 35, in __init__
+    self.rhs = self.get_prep_lookup()
+               ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/lookups.py", line 391, in get_prep_lookup
+    return super().get_prep_lookup()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/lookups.py", line 93, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/fields/__init__.py", line 2750, in get_prep_value
+    return self.to_python(value)
+           ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/fields/__init__.py", line 2768, in to_python
+    raise exceptions.ValidationError(
+    ...<3 lines>...
+    )
+django.core.exceptions.ValidationError: ['“<user_id>” is not a valid UUID.']
+[ERROR] 2026-03-13 08:53:18,676 django.server "GET /auth/verify-email/?uid=%3Cuser_id%3E&token=%3Ctoken%3E HTTP/1.1" 500 180439
+[INFO] 2026-03-13 09:00:13,474 django.server "GET /auth/verify-email HTTP/1.1" 301 0
+[WARNING] 2026-03-13 09:00:13,477 django.request Bad Request: /auth/verify-email/
+[WARNING] 2026-03-13 09:00:13,478 django.server "GET /auth/verify-email/ HTTP/1.1" 400 38
+[WARNING] 2026-03-13 09:03:51,379 django.request Method Not Allowed: /auth/register/
+[WARNING] 2026-03-13 09:03:51,380 django.server "GET /auth/register/ HTTP/1.1" 405 40
+[WARNING] 2026-03-13 10:02:32,433 django.request Method Not Allowed: /auth/login/
+[WARNING] 2026-03-13 10:02:32,461 django.server "GET /auth/login/ HTTP/1.1" 405 40
+[WARNING] 2026-03-13 10:08:57,616 django.request Method Not Allowed: /auth/login/
+[WARNING] 2026-03-13 10:08:57,620 django.server "GET /auth/login/ HTTP/1.1" 405 40
+[WARNING] 2026-03-13 10:08:59,541 django.request Method Not Allowed: /auth/login/
+[WARNING] 2026-03-13 10:08:59,541 django.server "GET /auth/login/ HTTP/1.1" 405 40
+[INFO] 2026-03-13 10:09:31,306 django.server "GET /auth/resend-verification HTTP/1.1" 301 0
+[WARNING] 2026-03-13 10:09:31,315 django.request Method Not Allowed: /auth/resend-verification/
+[WARNING] 2026-03-13 10:09:31,316 django.server "GET /auth/resend-verification/ HTTP/1.1" 405 40
+[WARNING] 2026-03-13 10:17:35,842 django.request Bad Request: /auth/register/
+[WARNING] 2026-03-13 10:17:35,844 django.server "POST /auth/register/ HTTP/1.1" 400 61
+[INFO] 2026-03-13 11:20:17,559 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-13 11:20:56,363 django.request Not Found: /api/register/
+[WARNING] 2026-03-13 11:20:56,364 django.server "POST /api/register/ HTTP/1.1" 404 2361
+[WARNING] 2026-03-13 11:21:51,401 django.request Not Found: /register
+[WARNING] 2026-03-13 11:21:51,403 django.server "GET /register HTTP/1.1" 404 2345
+[WARNING] 2026-03-13 11:21:51,682 django.request Not Found: /favicon.ico
+[WARNING] 2026-03-13 11:21:51,683 django.server "GET /favicon.ico HTTP/1.1" 404 2354
+[WARNING] 2026-03-13 11:22:12,994 django.request Method Not Allowed: /auth/register/
+[WARNING] 2026-03-13 11:22:12,995 django.server "GET /auth/register/ HTTP/1.1" 405 40
+[WARNING] 2026-03-13 11:22:58,761 django.request Bad Request: /auth/register/
+[WARNING] 2026-03-13 11:22:58,761 django.server "POST /auth/register/ HTTP/1.1" 400 70
+[WARNING] 2026-03-13 11:25:38,894 django.request Bad Request: /auth/register/
+[WARNING] 2026-03-13 11:25:38,894 django.server "POST /auth/register/ HTTP/1.1" 400 67
+[WARNING] 2026-03-13 11:26:12,691 django.request Bad Request: /auth/register/
+[WARNING] 2026-03-13 11:26:12,692 django.server "POST /auth/register/ HTTP/1.1" 400 70
+[WARNING] 2026-03-13 11:33:57,280 django.request Bad Request: /auth/register/
+[WARNING] 2026-03-13 11:33:57,280 django.server "POST /auth/register/ HTTP/1.1" 400 61
+[WARNING] 2026-03-13 11:35:58,412 django.request Bad Request: /auth/register/
+[WARNING] 2026-03-13 11:35:58,413 django.server "POST /auth/register/ HTTP/1.1" 400 76
+[ERROR] 2026-03-13 11:37:46,188 django.request Internal Server Error: /auth/register/
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/jonah/Brain/engines/auth_engine/views.py", line 50, in post
+    data = register_user(**serializer.validated_data)
+TypeError: register_user() got an unexpected keyword argument 'email'
+[ERROR] 2026-03-13 11:37:46,191 django.server "POST /auth/register/ HTTP/1.1" 500 96393
+[INFO] 2026-03-13 12:12:53,810 django.utils.autoreload Watching for file changes with StatReloader
+[ERROR] 2026-03-13 12:13:44,107 django.request Internal Server Error: /auth/register/
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/jonah/Brain/engines/auth_engine/views.py", line 50, in post
+    data = register_user(**serializer.validated_data)
+TypeError: register_user() got an unexpected keyword argument 'email'
+[ERROR] 2026-03-13 12:13:44,112 django.server "POST /auth/register/ HTTP/1.1" 500 96410
+[INFO] 2026-03-13 12:16:03,224 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-13 12:16:04,273 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:16:05,761 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-13 12:16:06,641 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:16:11,574 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-13 12:16:12,429 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:16:26,215 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-13 12:16:27,230 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:16:30,916 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-13 12:16:31,936 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:53:35,614 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:53:52,282 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:55:32,312 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:55:33,654 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:55:35,222 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:55:37,177 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:55:39,749 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:55:41,553 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:55:43,005 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:55:44,233 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:55:49,048 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:55:50,469 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:55:56,034 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:55:56,837 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:56:06,498 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:56:07,155 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:58:31,148 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:58:32,325 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:58:34,773 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:58:35,371 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:58:38,721 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:58:39,409 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:58:43,815 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:58:44,827 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:58:46,988 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:58:47,582 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:58:50,894 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:58:51,857 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 12:58:57,516 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-13 12:58:58,115 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 13:01:02,879 django.utils.autoreload Watching for file changes with StatReloader
+[ERROR] 2026-03-13 13:01:48,865 django.request Internal Server Error: /auth/register/
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/jonah/Brain/engines/auth_engine/views.py", line 50, in post
+    data = register_user(**serializer.validated_data)
+TypeError: register_user() got an unexpected keyword argument 'email'
+[ERROR] 2026-03-13 13:01:48,878 django.server "POST /auth/register/ HTTP/1.1" 500 96406
+[INFO] 2026-03-13 13:15:26,235 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-13 13:15:40,956 django.utils.autoreload Watching for file changes with StatReloader
+[ERROR] 2026-03-13 13:17:23,686 django.request Internal Server Error: /auth/register/
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: auth_engine_user
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/jonah/Brain/engines/auth_engine/views.py", line 52, in post
+    data = register_user(schema)
+  File "/home/jonah/Brain/engines/auth_engine/services.py", line 30, in register_user
+    if User.objects.filter(email=email).exists():
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/query.py", line 1337, in exists
+    return self.query.has_results(using=self.db)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/sql/query.py", line 686, in has_results
+    return compiler.has_results()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/sql/compiler.py", line 1592, in has_results
+    return bool(self.execute_sql(SINGLE))
+                ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/sql/compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: auth_engine_user
+[ERROR] 2026-03-13 13:17:23,692 django.server "POST /auth/register/ HTTP/1.1" 500 161928
+[INFO] 2026-03-13 14:41:52,987 django.utils.autoreload Watching for file changes with StatReloader
+[ERROR] 2026-03-13 14:44:20,807 django.request Internal Server Error: /auth/register/
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/jonah/Brain/engines/auth_engine/views.py", line 52, in post
+    data = register_user(schema)
+  File "/home/jonah/Brain/engines/auth_engine/services.py", line 46, in register_user
+    send_verification_email(user)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/jonah/Brain/engines/auth_engine/utils/email.py", line 23, in send_verification_email
+    send_mail(
+    ~~~~~~~~~^
+        subject,
+        ^^^^^^^^
+    ...<3 lines>...
+        fail_silently=False,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 268, in wrapper
+    return func(*args, **kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/mail/__init__.py", line 108, in send_mail
+    return mail.send()
+           ~~~~~~~~~^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/mail/message.py", line 358, in send
+    return self.get_connection(fail_silently).send_messages([self])
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/mail/backends/smtp.py", line 130, in send_messages
+    new_conn_created = self.open()
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/mail/backends/smtp.py", line 88, in open
+    self.connection = self.connection_class(
+                      ~~~~~~~~~~~~~~~~~~~~~^
+        self.host, self.port, **connection_params
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/jonah/anaconda3/lib/python3.13/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/jonah/anaconda3/lib/python3.13/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/anaconda3/lib/python3.13/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+                                    self.source_address)
+                                    ^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/anaconda3/lib/python3.13/socket.py", line 840, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/anaconda3/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -2] Name or service not known
+[ERROR] 2026-03-13 14:44:20,814 django.server "POST /auth/register/ HTTP/1.1" 500 151546
+[INFO] 2026-03-13 15:01:28,252 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-13 15:01:49,328 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-13 15:02:52,669 django.request Bad Request: /auth/register/
+[WARNING] 2026-03-13 15:02:52,670 django.server "POST /auth/register/ HTTP/1.1" 400 33
+[ERROR] 2026-03-13 15:06:47,216 django.request Internal Server Error: /auth/login/
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/jonah/Brain/engines/auth_engine/views.py", line 66, in post
+    data = login_user(**serializer.validated_data)
+TypeError: login_user() got an unexpected keyword argument 'email'
+[ERROR] 2026-03-13 15:06:47,224 django.server "POST /auth/login/ HTTP/1.1" 500 96013
+[INFO] 2026-03-13 15:07:26,924 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-13 15:07:32,043 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-13 15:08:56,951 django.request Forbidden: /auth/login/
+[WARNING] 2026-03-13 15:08:56,952 django.server "POST /auth/login/ HTTP/1.1" 403 49
+[INFO] 2026-03-13 15:16:36,132 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-13 15:16:46,594 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:16:52,457 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-13 15:16:54,059 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:17:19,781 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-13 15:17:20,523 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:17:36,993 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-13 15:17:37,658 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:19:00,028 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-13 15:19:01,755 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:19:03,301 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-13 15:19:04,912 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:19:12,238 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-13 15:19:12,774 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:37:03,077 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-13 15:37:27,863 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:38:41,498 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-13 15:38:43,530 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:41:21,074 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-13 15:41:22,057 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:41:25,434 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-13 15:41:26,977 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:41:45,634 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-13 15:41:46,659 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:41:56,087 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-13 15:41:56,695 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:42:00,128 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-13 15:42:01,002 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 15:42:10,449 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-13 15:42:11,101 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-13 15:45:01,878 django.request Forbidden: /auth/login/
+[WARNING] 2026-03-13 15:45:01,882 django.server "POST /auth/login/ HTTP/1.1" 403 49
+[ERROR] 2026-03-13 15:57:20,442 django.request Internal Server Error: /auth/register/
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/jonah/Brain/engines/auth_engine/views.py", line 54, in post
+    return Response(data.model_dump(), status=status.HTTP_201_CREATED)
+                    ^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'model_dump'
+[ERROR] 2026-03-13 15:57:20,476 django.server "POST /auth/register/ HTTP/1.1" 500 97040
+[INFO] 2026-03-13 15:58:18,902 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-13 15:58:24,232 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-13 16:00:49,292 django.request Bad Request: /auth/register/
+[WARNING] 2026-03-13 16:00:49,293 django.server "POST /auth/register/ HTTP/1.1" 400 33
+[WARNING] 2026-03-13 16:06:52,076 django.request Forbidden: /auth/login/
+[WARNING] 2026-03-13 16:06:52,106 django.server "POST /auth/login/ HTTP/1.1" 403 39
+[INFO] 2026-03-13 16:33:45,302 django.server "POST /auth/login/ HTTP/1.1" 200 332
+[INFO] 2026-03-13 16:38:59,630 django.server "POST /auth/register/ HTTP/1.1" 201 167
+[WARNING] 2026-03-13 16:46:10,277 django.request Not Found: /verify-email/
+[WARNING] 2026-03-13 16:46:10,288 django.server "GET //verify-email/?uid=22580927-73c1-42f6-bc70-3b7959e00631&token=41cb55ad-cb1c-4862-ae67-91a4fb81c348 HTTP/1.1" 404 2448
+[ERROR] 2026-03-13 17:00:10,983 django.request Internal Server Error: /auth/verify-email/
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.NotNullViolation: null value in column "email_verification_token" of relation "auth_engine_user" violates not-null constraint
+DETAIL:  Failing row contains (pbkdf2_sha256$1200000$6XIMvlZHN5kZrIUCQ0hlJy$R0D87g1p+e42niuLRkD..., f, 22580927-73c1-42f6-bc70-3b7959e00631, jonahmaloba184@gmail.com, Jonah, t, f, 2026-03-13 16:38:54.882358+00, null, , null, null).
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/jonah/Brain/engines/auth_engine/views.py", line 138, in get
+    data = verify_email(schema)
+  File "/home/jonah/Brain/engines/auth_engine/services.py", line 161, in verify_email
+    user.save(update_fields=['is_active', 'email_verification_token', 'email_verification_expiry'])
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/contrib/auth/base_user.py", line 62, in save
+    super().save(**kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/base.py", line 1110, in _save_table
+    results = self._do_update(
+        base_qs,
+    ...<5 lines>...
+        returning_fields,
+    )
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/base.py", line 1213, in _do_update
+    return filtered._update(values, returning_fields)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/query.py", line 1327, in _update
+    return query.get_compiler(self.db).execute_returning_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/sql/compiler.py", line 2140, in execute_returning_sql
+    row_count = self.execute_sql(ROW_COUNT)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/sql/compiler.py", line 2111, in execute_sql
+    row_count = super().execute_sql(result_type)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/sql/compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.IntegrityError: null value in column "email_verification_token" of relation "auth_engine_user" violates not-null constraint
+DETAIL:  Failing row contains (pbkdf2_sha256$1200000$6XIMvlZHN5kZrIUCQ0hlJy$R0D87g1p+e42niuLRkD..., f, 22580927-73c1-42f6-bc70-3b7959e00631, jonahmaloba184@gmail.com, Jonah, t, f, 2026-03-13 16:38:54.882358+00, null, , null, null).
+
+[ERROR] 2026-03-13 17:00:11,130 django.server "GET /auth/verify-email/?uid=22580927-73c1-42f6-bc70-3b7959e00631&token=41cb55ad-cb1c-4862-ae67-91a4fb81c348 HTTP/1.1" 500 190263
+[ERROR] 2026-03-13 17:00:32,501 django.request Internal Server Error: /auth/verify-email/
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.NotNullViolation: null value in column "email_verification_token" of relation "auth_engine_user" violates not-null constraint
+DETAIL:  Failing row contains (pbkdf2_sha256$1200000$6XIMvlZHN5kZrIUCQ0hlJy$R0D87g1p+e42niuLRkD..., f, 22580927-73c1-42f6-bc70-3b7959e00631, jonahmaloba184@gmail.com, Jonah, t, f, 2026-03-13 16:38:54.882358+00, null, , null, null).
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/jonah/Brain/engines/auth_engine/views.py", line 138, in get
+    data = verify_email(schema)
+  File "/home/jonah/Brain/engines/auth_engine/services.py", line 161, in verify_email
+    user.save(update_fields=['is_active', 'email_verification_token', 'email_verification_expiry'])
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/contrib/auth/base_user.py", line 62, in save
+    super().save(**kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/base.py", line 1110, in _save_table
+    results = self._do_update(
+        base_qs,
+    ...<5 lines>...
+        returning_fields,
+    )
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/base.py", line 1213, in _do_update
+    return filtered._update(values, returning_fields)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/query.py", line 1327, in _update
+    return query.get_compiler(self.db).execute_returning_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/sql/compiler.py", line 2140, in execute_returning_sql
+    row_count = self.execute_sql(ROW_COUNT)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/sql/compiler.py", line 2111, in execute_sql
+    row_count = super().execute_sql(result_type)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/models/sql/compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.IntegrityError: null value in column "email_verification_token" of relation "auth_engine_user" violates not-null constraint
+DETAIL:  Failing row contains (pbkdf2_sha256$1200000$6XIMvlZHN5kZrIUCQ0hlJy$R0D87g1p+e42niuLRkD..., f, 22580927-73c1-42f6-bc70-3b7959e00631, jonahmaloba184@gmail.com, Jonah, t, f, 2026-03-13 16:38:54.882358+00, null, , null, null).
+
+[ERROR] 2026-03-13 17:00:32,505 django.server "GET /auth/verify-email/?uid=22580927-73c1-42f6-bc70-3b7959e00631&token=41cb55ad-cb1c-4862-ae67-91a4fb81c348 HTTP/1.1" 500 190263
+[INFO] 2026-03-13 17:18:46,624 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:19:08,486 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:19:41,693 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:19:47,429 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:19:52,777 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:19:53,428 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:19:58,744 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:19:59,227 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:20:03,487 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:20:04,090 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:20:11,468 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:20:12,955 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:20:18,172 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:20:18,924 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:20:22,140 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:20:24,744 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:21:07,093 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:21:07,679 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:21:11,846 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:21:12,608 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:21:13,893 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:21:14,410 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:21:18,793 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:21:19,458 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:21:26,817 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:21:27,640 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:21:29,938 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:21:30,592 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:21:31,923 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:21:32,707 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:21:35,060 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:21:35,596 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:21:39,908 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:21:40,536 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:21:45,846 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:21:46,534 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:21:54,925 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-13 17:21:55,540 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-13 17:25:21,864 django.server "POST /auth/register/ HTTP/1.1" 201 167
+[INFO] 2026-03-13 17:29:35,343 django.server "POST /auth/register/ HTTP/1.1" 201 167
+[WARNING] 2026-03-13 17:31:58,206 django.request Forbidden: /auth/login/
+[WARNING] 2026-03-13 17:31:58,207 django.server "POST /auth/login/ HTTP/1.1" 403 49
+[WARNING] 2026-03-13 17:32:49,666 django.request Not Found: /verify-email/
+[WARNING] 2026-03-13 17:32:49,667 django.server "GET //verify-email/?uid=3bc64bbe-2733-4693-9bbe-4617554a2e25&token=22979f07-4a62-49d5-907e-ca6de08cf8e4 HTTP/1.1" 404 2448
+[WARNING] 2026-03-13 17:39:55,155 django.request Not Found: /verify-email/
+[WARNING] 2026-03-13 17:39:55,254 django.server "GET //verify-email/?uid=3bc64bbe-2733-4693-9bbe-4617554a2e25&token=22979f07-4a62-49d5-907e-ca6de08cf8e4 HTTP/1.1" 404 2448
+[ERROR] 2026-03-13 17:40:06,014 django.request Internal Server Error: /auth/verify-email/
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/jonah/Brain/engines/auth_engine/views.py", line 143, in get
+    success = verify_email(token)
+  File "/home/jonah/Brain/engines/auth_engine/services.py", line 139, in verify_email
+    uid = data.uid
+          ^^^^^^^^
+AttributeError: 'str' object has no attribute 'uid'
+[ERROR] 2026-03-13 17:40:06,124 django.server "GET /auth/verify-email/?uid=3bc64bbe-2733-4693-9bbe-4617554a2e25&token=22979f07-4a62-49d5-907e-ca6de08cf8e4 HTTP/1.1" 500 103466
+[INFO] 2026-03-14 07:27:26,410 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-14 07:28:21,540 django.request Bad Request: /auth/verify-email/
+[WARNING] 2026-03-14 07:28:21,541 django.server "GET /auth/verify-email/ HTTP/1.1" 400 38
+[INFO] 2026-03-14 07:38:45,667 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:38:47,191 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:39:04,289 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:39:05,312 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:39:29,917 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:39:30,931 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:39:35,339 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:39:36,352 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:39:38,655 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:39:39,297 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:39:44,600 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:39:45,480 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:39:49,801 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:39:50,277 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:39:55,560 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:39:56,048 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:39:58,235 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:39:59,063 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:40:10,411 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:40:11,085 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:40:47,951 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:40:48,756 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:40:55,268 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:40:55,785 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:41:01,058 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:41:01,898 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:41:07,257 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/views.py changed, reloading.
+[INFO] 2026-03-14 07:41:08,009 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:42:24,286 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-14 07:42:56,895 django.request Bad Request: /auth/verify-email/
+[WARNING] 2026-03-14 07:42:56,898 django.server "GET /auth/verify-email/ HTTP/1.1" 400 38
+[INFO] 2026-03-14 07:46:03,607 django.server "POST /auth/register/ HTTP/1.1" 201 167
+[WARNING] 2026-03-14 07:47:11,053 django.request Not Found: /verify-email/
+[WARNING] 2026-03-14 07:47:11,056 django.server "GET //verify-email/?uid=85e24762-aef1-4844-ac8a-6872fb550509&token=c6b33d20-2910-4012-b0e7-d6798d193523 HTTP/1.1" 404 2448
+[INFO] 2026-03-14 07:47:31,784 django.server "GET /auth/verify-email/?uid=85e24762-aef1-4844-ac8a-6872fb550509&token=c6b33d20-2910-4012-b0e7-d6798d193523 HTTP/1.1" 200 41
+[INFO] 2026-03-14 07:56:39,470 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-14 07:56:40,140 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:56:41,400 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-14 07:56:42,017 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 07:57:15,834 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-14 07:57:16,404 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:00:23,976 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:03:29,588 django.server "POST /auth/register/ HTTP/1.1" 201 167
+[INFO] 2026-03-14 08:09:46,445 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-14 08:09:46,473 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-14 08:09:47,459 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:09:47,468 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:10:26,467 django.server "POST /auth/register/ HTTP/1.1" 201 167
+[INFO] 2026-03-14 08:14:28,202 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-14 08:14:28,730 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:14:40,152 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-14 08:14:40,795 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:18:07,109 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-14 08:18:07,725 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:18:16,064 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-14 08:18:16,625 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:18:27,985 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-14 08:18:28,679 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:18:48,843 django.server "GET /verify-email/?uid=7cb494f1-8dc2-4cf0-89c3-56fc30523317&token=274cbfde-cbec-43a9-939a-7de6f448931f HTTP/1.1" 200 41
+[INFO] 2026-03-14 08:21:53,729 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-14 08:21:54,489 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:21:57,759 django.utils.autoreload /home/jonah/Brain/core/urls.py changed, reloading.
+[INFO] 2026-03-14 08:21:58,259 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:22:28,947 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-14 08:22:30,226 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:23:15,408 django.server "POST /auth/register/ HTTP/1.1" 201 167
+[WARNING] 2026-03-14 08:24:09,725 django.request Not Found: /verify-email/
+[WARNING] 2026-03-14 08:24:09,726 django.server "GET //verify-email/?uid=73144fb1-da50-4cbc-897a-0baf722f9498&token=563ec514-44b4-478a-b47d-a71c024a7441 HTTP/1.1" 404 2448
+[INFO] 2026-03-14 08:32:12,098 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/utils/email.py changed, reloading.
+[INFO] 2026-03-14 08:32:13,184 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:32:21,910 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/utils/email.py changed, reloading.
+[INFO] 2026-03-14 08:32:22,717 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:32:31,098 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/utils/email.py changed, reloading.
+[INFO] 2026-03-14 08:32:31,539 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:32:32,901 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/utils/email.py changed, reloading.
+[INFO] 2026-03-14 08:32:33,725 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:32:37,386 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/utils/email.py changed, reloading.
+[INFO] 2026-03-14 08:32:38,279 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:32:44,717 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/utils/email.py changed, reloading.
+[INFO] 2026-03-14 08:32:45,189 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:32:47,491 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/utils/email.py changed, reloading.
+[INFO] 2026-03-14 08:32:47,963 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:35:46,697 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/utils/email.py changed, reloading.
+[INFO] 2026-03-14 08:35:47,367 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:35:56,842 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-14 08:35:57,403 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 08:36:21,899 django.server "POST /auth/register/ HTTP/1.1" 201 167
+[INFO] 2026-03-14 08:37:36,939 django.server "GET /auth/verify-email/?uid=76081c54-a65d-4b33-a4b7-bb97e43d9889&token=b0526544-8048-4268-ad75-1db31c6acecd HTTP/1.1" 200 41
+[WARNING] 2026-03-14 08:38:30,504 django.request Bad Request: /auth/login/
+[WARNING] 2026-03-14 08:38:30,504 django.server "POST /auth/login/ HTTP/1.1" 400 76
+[WARNING] 2026-03-14 08:38:58,196 django.request Bad Request: /auth/login/
+[WARNING] 2026-03-14 08:38:58,196 django.server "POST /auth/login/ HTTP/1.1" 400 76
+[INFO] 2026-03-14 08:40:00,951 django.server "POST /auth/login/ HTTP/1.1" 200 332
+[INFO] 2026-03-14 08:48:52,083 django.server "POST /auth/resend-verification/ HTTP/1.1" 200 37
+[INFO] 2026-03-14 08:50:23,376 django.server "POST /auth/register/ HTTP/1.1" 201 167
+[INFO] 2026-03-14 08:50:52,954 django.server "POST /auth/resend-verification/ HTTP/1.1" 200 40
+[INFO] 2026-03-14 08:51:20,225 django.server "GET /auth/verify-email/?uid=4cb757f1-411c-4d82-8360-3fceb5988990&token=9e1881e5-c913-48c8-bdf3-b5a6761df133 HTTP/1.1" 200 41
+[WARNING] 2026-03-14 08:56:51,252 django.request Forbidden: /auth/update-password/
+[WARNING] 2026-03-14 08:56:51,253 django.server "POST /auth/update-password/ HTTP/1.1" 403 27
+[INFO] 2026-03-14 08:58:01,825 django.server "POST /auth/login/ HTTP/1.1" 200 332
+[WARNING] 2026-03-14 09:00:37,119 django.request Bad Request: /auth/update-password/
+[WARNING] 2026-03-14 09:00:37,119 django.server "POST /auth/update-password/ HTTP/1.1" 400 44
+[ERROR] 2026-03-14 09:01:50,992 django.request Internal Server Error: /auth/update-password/
+Traceback (most recent call last):
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/jonah/Brain/engines/auth_engine/views.py", line 187, in post
+    data = update_password(request.user, schema)  # Pass the schema
+  File "/home/jonah/Brain/engines/auth_engine/services.py", line 195, in update_password
+    if not verify_password(data.old_password, user_password):
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/engines/auth_engine/utils/auth.py", line 20, in verify_password
+    return check_password(raw_password, hashed_password)
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/contrib/auth/hashers.py", line 83, in check_password
+    is_correct, must_update = verify_password(password, encoded, preferred=preferred)
+                              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/contrib/auth/hashers.py", line 45, in verify_password
+    fake_runtime = password is None or not is_password_usable(encoded)
+                                           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/jonah/Brain/venv/lib/python3.13/site-packages/django/contrib/auth/hashers.py", line 36, in is_password_usable
+    return encoded is None or not encoded.startswith(UNUSABLE_PASSWORD_PREFIX)
+                                  ^^^^^^^^^^^^^^^^^^
+AttributeError: 'User' object has no attribute 'startswith'
+[ERROR] 2026-03-14 09:01:50,996 django.server "POST /auth/update-password/ HTTP/1.1" 500 121164
+[INFO] 2026-03-14 09:09:42,448 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-14 09:09:43,285 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:09:46,896 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-14 09:09:47,752 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:09:50,069 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-14 09:09:51,079 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:10:39,381 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-14 09:10:40,267 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:10:43,726 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-14 09:10:44,360 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:10:47,651 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-14 09:10:48,244 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:10:56,615 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-14 09:10:57,263 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:11:04,618 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-14 09:11:05,293 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:11:28,870 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-14 09:11:29,377 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:11:34,567 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-14 09:11:35,069 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:12:26,434 django.server "POST /auth/login/ HTTP/1.1" 200 332
+[INFO] 2026-03-14 09:13:02,166 django.server "POST /auth/update-password/ HTTP/1.1" 200 44
+[INFO] 2026-03-14 09:14:29,947 django.server "POST /auth/login/ HTTP/1.1" 200 332
+[INFO] 2026-03-14 09:21:00,635 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-14 09:21:01,364 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:21:02,820 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-14 09:21:03,503 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:22:43,194 django.utils.autoreload /home/jonah/Brain/core/settings.py changed, reloading.
+[INFO] 2026-03-14 09:22:43,922 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:23:44,150 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-14 09:23:44,819 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:23:49,003 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/services.py changed, reloading.
+[INFO] 2026-03-14 09:23:49,524 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-14 09:27:01,188 django.request Forbidden: /auth/logout/
+[WARNING] 2026-03-14 09:27:01,189 django.server "POST /auth/logout/ HTTP/1.1" 403 27
+[INFO] 2026-03-14 09:27:37,632 django.server "POST /auth/login/ HTTP/1.1" 200 332
+[INFO] 2026-03-14 09:28:53,917 django.server "POST /auth/logout/ HTTP/1.1" 200 38
+[WARNING] 2026-03-14 09:29:34,170 django.request Not Found: /auth/me/
+[WARNING] 2026-03-14 09:29:34,171 django.server "GET /auth/me/ HTTP/1.1" 404 4369
+[INFO] 2026-03-14 09:36:03,504 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-14 09:36:04,279 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:36:05,936 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-14 09:36:06,889 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:36:17,361 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-14 09:36:18,066 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:37:24,428 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-14 09:37:25,604 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 09:37:34,113 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/models.py changed, reloading.
+[INFO] 2026-03-14 09:37:34,981 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 10:09:38,204 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-14 10:09:38,952 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 10:09:42,334 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-14 10:09:42,929 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 10:09:45,308 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-14 10:09:45,967 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 10:09:49,346 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-14 10:09:50,483 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 10:09:53,904 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-14 10:09:54,519 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 10:09:58,878 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-14 10:09:59,443 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-14 10:10:02,829 django.utils.autoreload /home/jonah/Brain/engines/auth_engine/serializers.py changed, reloading.
+[INFO] 2026-03-14 10:10:03,422 django.utils.autoreload Watching for file changes with StatReloader
